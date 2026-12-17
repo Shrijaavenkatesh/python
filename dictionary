@@ -1,25 +1,42 @@
-employee = ("Vidhya", 129, "HR", 50000, "CBE")
+student={"Name":"vidhya","Roll No":129,"Department":"Computer Science","Age":19,"Mark":85}
+print("Student Details : ")
+print(student)
+print("\nStudent Name: ",student["Name"])
+student["city"]="DPM"
+print("\nAfter adding city:")
+print(student)
+student["Mark"]=90
+print("\nAfter updating mark:")
+print(student)
+student.pop("Age")
+print("\nAfter removing age:")
+print(student)
+print("\nKeys:",student.keys())
+print("\nValues:",student.values())
+print("\nItems:",student.items())
+print("\nLength:",len(student))
+print("Is Name present?","Name" in student)
+new_student=student.copy()
+print("\nCopied Dictionary:")
+print(new_student)
+new_student.clear()
+print("\nAfter clearing:")
+print(new_student)
 
-print("Employee details: ")
-print(employee)
 
-print("\nEmployee name: ", employee[0])
-print("Employee ID: ", employee[1])
-print("Designation: ", employee[2])
 
-print("\nLength: ", len(employee))
-print("Count: ", employee.count(25000))
-print("Index: ", employee.index(129))
 
-salary = (25000, 30000, 35000, 45000, 40000)
-print("Maximum salary: ", max(salary))
-print("Minimum salary: ", min(salary))
 
-new_employee = employee + ("IT department",)
-print("\nAfter concatenation: ")
-print(new_employee)
 
-print("\nRepetition: ")
-print(employee * 2)
 
-print("\nIs Vidhya present?", "Vidhya" in employee)
+
+
+
+
+
+
+
+
+
+
+
